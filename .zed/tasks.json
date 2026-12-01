@@ -1,0 +1,11 @@
+[
+  {
+    "label": "run",
+    "command": "just run",
+    "reveal": "no_focus",
+    "reveal_target": "dock",
+    "hide": "on_success",
+    "save": "all",
+    "allow_concurrent_runs": false,
+  },
+]
